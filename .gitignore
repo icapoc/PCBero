@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+*.lck
+*.bak
+*.kicad_prl
+.~lock.*
+tools/*.jar
